@@ -2,155 +2,181 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore Manipur’s destinations, culture and cuisine, see current conditions in Imphal and plan your visit.">
-    <meta name="color-scheme" content="light">
-    <meta name="theme-color" content="#10392f">
-    <title>Explore Manipur</title>
+    <title>Explore Manipur – Home</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
 </head>
-<body class="home-page">
-<a class="skip-link" href="#main-content">Skip to content</a>
-<div class="utility-bar">
-    <div class="wrap utility-inner">
-        <span><span class="pin-icon" aria-hidden="true"></span> Manipur, Northeast India</span>
-        <a href="plan.html#travel-advisory"><span class="notice-dot" aria-hidden="true"></span> Travel advisory <span aria-hidden="true">↗</span></a>
+<body class="dark home-page">
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="brand">
+            EXPLORE MANIPUR
+            <span>Culture • Cuisine • Journeys</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="cuisine.html">Cuisine</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="interactive.html">FAQ</a></li>
+        </ul>
     </div>
-</div>
-<header class="site-header">
-    <div class="wrap header-inner">
-        <a class="brand" href="index.html" aria-label="Explore Manipur home"><span class="brand-icon" aria-hidden="true"><i></i></span><span class="brand-name"><small>EXPLORE</small><strong>MANIPUR</strong></span></a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>Menu <span aria-hidden="true">☰</span></button>
-        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
-            <a href="index.html" aria-current="page">Home</a>
-            <a href="places.html">Destinations</a>
-            <a href="culture.html">Culture</a>
-            <a href="cuisine.html">Cuisine</a>
-            <a href="sports.html">Sports</a>
-            <a href="festivals.html">Festivals</a>
-            <a href="interactive.html">Visitor FAQ</a>
-        </nav>
-        <a class="button button-green header-cta" href="plan.html">Plan your trip <span aria-hidden="true">↗</span></a>
-    </div>
-</header>
-<main id="main-content">
-    <section class="home-hero">
-        <div class="wrap home-hero-inner">
-            <div class="hero-copy">
-                <p class="eyebrow eyebrow-light"><span aria-hidden="true"></span> Northeast India</p>
-                <h1>Discover<br><em>Manipur.</em></h1>
-                <p class="hero-description">Explore floating islands, hill landscapes and the markets and traditions that make Manipur distinctive.</p>
-                <div class="hero-actions">
-                    <a class="button button-gold" href="plan.html">Plan your trip <span aria-hidden="true">↗</span></a>
-                    <a class="button button-outline" href="places.html">Explore destinations <span aria-hidden="true">→</span></a>
+</nav>
+
+<main>
+    <section class="section">
+        <div class="hero">
+            <div class="hero-text">
+                <h1>Manipur, the jewel in the hills.</h1>
+                <p>
+                    A land of floating lakes, sacred dances, and food that feels like home.
+                    This mini-portal brings together the culture, traditions, cuisines, and
+                    travel spots of Manipur in one place for you to explore.
+                </p>
+                <div class="hero-cta">
+                    <a href="culture.html" class="btn-primary">Start with culture →</a>
+                    <a href="interactive.html" class="btn-ghost">Test your knowledge</a>
                 </div>
             </div>
-            <a class="hero-location" href="places.html#loktak"><span class="pin-icon" aria-hidden="true"></span> Loktak Lake, Bishnupur</a>
+        <div class="home-row">
+            <article class="photo-card"
+             style="background-image: url('imphal.png');">
+            <div class="photo-card-content">
+                <div class="photo-card-title">Imphal</div>
+                <div class="photo-card-tagline">• Capital City Of Manipur.</div>
+            </div>
         </div>
     </section>
 
-    <section class="weather-wrap wrap" id="imphal-weather" aria-label="Current weather in Imphal">
-        <div class="weather-card" data-weather>
-            <div class="weather-location">
-                <span class="weather-icon" data-weather-icon aria-hidden="true">☁</span>
-                <div><p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Current weather</p><h2>Imphal, Manipur</h2></div>
-            </div>
-            <div class="weather-reading" role="status" aria-atomic="true">
-                <span class="weather-temperature" data-weather-temp>—</span>
-                <div><p class="weather-condition" data-weather-condition>See the local forecast</p><p class="weather-small" data-weather-time></p></div>
-            </div>
-            <dl class="weather-stats">
-                <div><dt>Humidity</dt><dd data-weather-humidity>—</dd></div>
-                <div><dt>Wind</dt><dd data-weather-wind>—</dd></div>
-            </dl>
-            <div class="weather-source">
-                <a class="text-link" href="https://mausam.imd.gov.in/imphal/">Local forecast <span aria-hidden="true">↗</span></a>
-                <a class="weather-small" href="https://open-meteo.com/">Data by Open-Meteo</a>
-                <button class="text-link weather-retry" data-weather-retry type="button" hidden>Try again</button>
-            </div>
-        </div>
-        <noscript><p class="noscript-note">Enable JavaScript for current readings or visit the local forecast.</p></noscript>
-    </section>
+<!-- photo grid -->
 
-    <section class="wrap section-space home-destinations" aria-labelledby="destinations-title">
-        <header class="section-heading split-heading">
-            <div><p class="eyebrow"><span aria-hidden="true"></span> Where to go</p><h2 id="destinations-title">Places worth the journey</h2></div>
-            <a class="text-link" href="places.html">All destinations <span aria-hidden="true">↗</span></a>
+<section class="section">
+    <header class="section-header">
+        <h2 class="section-title">Visual glimpses of Manipur</h2>
+        <p class="section-subtitle">
+            A few frames where lakes, markets, and dances steal the light.
+        </p>
+    </header>
+<div class="photo-grid">
+        <article class="photo-card"
+                 style="background-image: url('loktak.png');">
+            <div class="photo-card-content">
+                <div class="photo-card-title">Loktak Lake</div>
+                <div class="photo-card-tagline">
+                    Morning mist, floating phumdis, and quiet boats.
+                </div>
+                <div class="photo-chip-row">
+                    <span class="photo-chip">Floating lake</span>
+                    <span class="photo-chip">Sunrise</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="photo-card"
+                 style="background-image: url('ras_leela.png');">
+            <div class="photo-card-content">
+                <div class="photo-card-title">Ras Leela</div>
+                <div class="photo-card-tagline">
+                    Circular motion, soft steps, and stories of devotion.
+                </div>
+                <div class="photo-chip-row">
+                    <span class="photo-chip">Dance</span>
+                    <span class="photo-chip">Tradition</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="photo-card"
+                 style="background-image: url('ima_keithel.png');">
+            <div class="photo-card-content">
+                <div class="photo-card-title">Ima Keithel</div>
+                <div class="photo-card-tagline">
+                    Mothers, markets, and everyday city heartbeat.
+                </div>
+                <div class="photo-chip-row">
+                    <span class="photo-chip">Market</span>
+                    <span class="photo-chip">Women-led</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="photo-card"
+                 style="background-image: url('hill.png');">
+            <div class="photo-card-content">
+                <div class="photo-card-title">Hill horizons</div>
+                <div class="photo-card-tagline">
+                    Long roads, green ridges, and slow-changing skies.
+                </div>
+                <div class="photo-chip-row">
+                    <span class="photo-chip">Hills</span>
+                    <span class="photo-chip">Road trips</span>
+                </div>
+            </div>
+        </article>
+    </div>
+</section>
+    <section class="section">
+        <header class="section-header">
+            <h2 class="section-title">What you’ll find here</h2>
+            <p class="section-subtitle">Three simple sections that open up one state’s whole story.</p>
         </header>
-        <div class="destination-grid">
-
-        <article class="destination-card">
-            <a class="destination-link" href="places.html#loktak">
-                <div class="destination-image"><img src="loktak.png" alt="" loading="lazy"><span>Nature</span></div>
-                <div class="destination-content"><h3>Loktak Lake</h3><p>See the floating phumdis that shape Manipur’s largest lake.</p><span class="round-arrow" aria-hidden="true">↗</span></div>
-            </a>
-        </article>
-
-        <article class="destination-card">
-            <a class="destination-link" href="places.html#kangla">
-                <div class="destination-image"><img src="kangla.jpg" alt="" loading="lazy"><span>Heritage</span></div>
-                <div class="destination-content"><h3>Kangla Fort</h3><p>Explore the former royal seat of Manipur in the heart of Imphal.</p><span class="round-arrow" aria-hidden="true">↗</span></div>
-            </a>
-        </article>
-
-        <article class="destination-card">
-            <a class="destination-link" href="places.html#ima-keithel">
-                <div class="destination-image"><img src="ima_keithel.png" alt="" loading="lazy"><span>Local life</span></div>
-                <div class="destination-content"><h3>Ima Keithel</h3><p>Browse textiles, produce and spices at Imphal’s women-led market.</p><span class="round-arrow" aria-hidden="true">↗</span></div>
-            </a>
-        </article>
-        </div>
-    </section>
-    <section class="experience-section" aria-labelledby="experiences-title">
-        <div class="wrap section-space">
-            <header class="section-heading">
-                <p class="eyebrow"><span aria-hidden="true"></span> What to experience</p>
-                <h2 id="experiences-title">Closer to local life</h2>
-            </header>
-            <div class="experience-grid">
-                <a class="experience-card" href="culture.html">
-                    <img src="ras_leela.png" alt="" loading="lazy">
-                    <div><h3>Culture &amp; traditions</h3><p>Discover Ras Leela, handloom and traditional music.</p></div>
-                    <span class="round-arrow" aria-hidden="true">↗</span>
-                </a>
-                <a class="experience-card" href="cuisine.html">
-                    <img src="cuisines.jpg" alt="" loading="lazy">
-                    <div><h3>Manipuri cuisine</h3><p>Find dishes to try, from eromba to black rice kheer.</p></div>
-                    <span class="round-arrow" aria-hidden="true">↗</span>
-                </a>
+        
+        <div class="photo-grid">
+        
+        <article class="photo-card"
+                 style="background-image: url('traditions.jpg');">
+            <div class="photo-card-content">
+                <div class="photo-card-title">Culture &amp; Traditions</div>
+                <div class="photo-card-tagline">
+                    Dive into Ras Leela, Lai Haraoba, traditional attire, and the everyday customs
+                    that quietly shape life in Manipur.
+                </div>
+                <div class="photo-chip-row">
+                    <span class="photo-chip">Dance</span>
+                    <span class="photo-chip">Music</span>
+                </div>
             </div>
-        </div>
-    </section>
-    <section class="wrap section-space">
-        <div class="planning-banner">
-            <div><p class="eyebrow eyebrow-light"><span aria-hidden="true"></span> Before you go</p><h2>Make the most of your visit.</h2><p>Find sample itineraries, entry requirements, transport tips and a checklist for your trip.</p></div>
-            <a class="button button-gold" href="plan.html">Open the trip planner <span aria-hidden="true">↗</span></a>
-        </div>
+        </article>
+
+        <article class="photo-card"
+                 style="background-image: url('cuisines.jpg');">
+            <div class="photo-card-content">
+                <div class="photo-card-title">Cuisines</div>
+                <div class="photo-card-tagline">
+                    From simple, soulful Kangshoi to spicy Eromba, explore dishes that mix hills,
+                    herbs, and homegrown ingredients.
+                </div>
+                <div class="photo-chip-row">
+                    <span class="photo-chip">Local ingredients</span>
+                    <span class="photo-chip">Comfort food</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="photo-card"
+                 style="background-image: url('shiroi_lily.jpg');">
+            <div class="photo-card-content">
+                <div class="photo-card-title">Tourist spots</div>
+                <div class="photo-card-tagline">
+                    Lakes, markets, hills, and heritage sites—get an overview of places that make
+                    Manipur a quiet but unforgettable destination.
+                </div>
+                <div class="photo-chip-row">
+                    <span class="photo-chip">Hills</span>
+                    <span class="photo-chip">Road trips</span>
+                </div>
+            </div>
+        </article>
+    </div>
     </section>
 </main>
-<footer class="site-footer">
-    <div class="wrap">
-        <div class="footer-main">
-            <div>
-                <a class="brand" href="index.html" aria-label="Explore Manipur home"><span class="brand-icon" aria-hidden="true"><i></i></span><span class="brand-name"><small>EXPLORE</small><strong>MANIPUR</strong></span></a>
-                <p>An independent travel guide to Manipur’s landscapes, food and living traditions.</p>
-            </div>
-            <nav aria-label="Explore Manipur footer links">
-                <strong>Explore</strong>
-                <a href="places.html">Destinations</a>
-                <a href="culture.html">Culture &amp; traditions</a>
-                <a href="cuisine.html">Manipuri cuisine</a>
-            </nav>
-            <nav aria-label="Visitor resources">
-                <strong>Visitor resources</strong>
-                <a href="plan.html">Plan your trip</a>
-                <a href="interactive.html">Visitor FAQ</a>
-                <a href="https://manipurtourism.gov.in/">Manipur Tourism <span aria-hidden="true">↗</span></a>
-            </nav>
-        </div>
-        <div class="footer-bottom"><span>Explore Manipur</span><a href="#main-content">Back to top <span aria-hidden="true">↑</span></a></div>
-    </div>
+
+<footer>
+    Built as a college project to showcase Manipur’s culture, food, and travel stories.
+    <br>2025
 </footer>
+
+<script src="script.js"></script>
 </body>
 </html>
