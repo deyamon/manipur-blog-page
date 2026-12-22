@@ -2,161 +2,108 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Explore Manipur – Interactive</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find answers about visiting Manipur, from entry permits to travel conditions, and try the Manipur quiz.">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#10392f">
+    <title>Explore Manipur | Visitor FAQ</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
-<body class="dark home-page">
-<nav class="navbar">
-    <div class="nav-container">
-        <div class="brand">
-            EXPLORE MANIPUR
-            <span>Culture • Cuisine • Journeys</span>
-        </div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="culture.html">Culture</a></li>
-            <li><a href="cuisine.html">Cuisine</a></li>
-            <li><a href="places.html">Places</a></li>
-            <li><a href="sports.html">Sports</a></li>
-            <li><a href="interactive.html" class="active">FAQ</a></li>
-        </ul>
-    </div>
-</nav>
-
-<main>
-    <section class="section">
-        <header class="section-header">
-            <h1 class="section-title">Interactive Corner</h1>
-            <p class="section-subtitle">
-                A small quiz and a simple festival calendar to help you remember more than just names.
-            </p>
-        </header>
-
-        <div class="quiz-container">
-            <h2>How well do you know Manipur?</h2>
-
-            <div class="quiz-question">
-                <h4>1. Which lake in Manipur is famous for its floating phumdis?</h4>
-                <ul class="quiz-options">
-                    <li>
-                        <label>
-                            <input type="radio" name="q1" value="loktak">
-                            Loktak Lake
-                        </label>
-                    </li>
-                    <li>
-                        <label>
-                            <input type="radio" name="q1" value="dal">
-                            Dal Lake
-                        </label>
-                    </li>
-                    <li>
-                        <label>
-                            <input type="radio" name="q1" value="chilika">
-                            Chilika Lake
-                        </label>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="quiz-question">
-                <h4>2. Ras Leela is a classical dance form from Manipur based on the story of:</h4>
-                <ul class="quiz-options">
-                    <li>
-                        <label>
-                            <input type="radio" name="q2" value="ramsita">
-                            Ram and Sita
-                        </label>
-                    </li>
-                    <li>
-                        <label>
-                            <input type="radio" name="q2" value="rasleela">
-                            Radha and Krishna
-                        </label>
-                    </li>
-                    <li>
-                        <label>
-                            <input type="radio" name="q2" value="shivparvati">
-                            Shiva and Parvati
-                        </label>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="quiz-question">
-                <h4>3. The endangered state animal of Manipur, also found in Keibul Lamjao National Park, is:</h4>
-                <ul class="quiz-options">
-                    <li>
-                        <label>
-                            <input type="radio" name="q3" value="sangai">
-                            Sangai (brow-antlered deer)
-                        </label>
-                    </li>
-                    <li>
-                        <label>
-                            <input type="radio" name="q3" value="rhino">
-                            One-horned Rhino
-                        </label>
-                    </li>
-                    <li>
-                        <label>
-                            <input type="radio" name="q3" value="snowleopard">
-                            Snow Leopard
-                        </label>
-                    </li>
-                </ul>
-            </div>
-
-            <div class="quiz-actions">
-                <button id="quiz-submit" class="btn-primary" type="button">Check answers</button>
-                <span id="quiz-result"></span>
-            </div>
-        </div>
-    </section>
-
-    <section class="section">
-        <header class="section-header">
-            <h2 class="section-title">Festival Calendar Snapshot</h2>
-            <p class="section-subtitle">
-                Click on a month to see one key festival or cultural highlight.
-            </p>
-        </header>
-
-        <div class="calendar-card">
-            <div class="month-grid">
-                <button class="month-chip" data-month="jan" type="button">Jan</button>
-                <button class="month-chip" data-month="feb" type="button">Feb</button>
-                <button class="month-chip" data-month="mar" type="button">Mar</button>
-                <button class="month-chip" data-month="apr" type="button">Apr</button>
-                <button class="month-chip" data-month="may" type="button">May</button>
-                <button class="month-chip" data-month="jun" type="button">Jun</button>
-                <button class="month-chip" data-month="jul" type="button">Jul</button>
-                <button class="month-chip" data-month="aug" type="button">Aug</button>
-                <button class="month-chip" data-month="sep" type="button">Sep</button>
-                <button class="month-chip" data-month="oct" type="button">Oct</button>
-                <button class="month-chip" data-month="nov" type="button">Nov</button>
-                <button class="month-chip" data-month="dec" type="button">Dec</button>
-            </div>
-            <p id="month-info" style="margin-top: 0.8rem; font-size: 0.9rem;">
-                Select a month to see a short note. You can customise this with more details for your project.
-            </p>
-
-            <div class="calendar-media">
-        <img
-            id="month-image"
-            src="assets/img/fest-default.jpg"
-            alt="Festival highlight"
-        >
+<body class="guide-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="utility-bar">
+    <div class="wrap utility-inner">
+        <span><span class="pin-icon" aria-hidden="true"></span> Manipur, Northeast India</span>
+        <a href="plan.html#travel-advisory"><span class="notice-dot" aria-hidden="true"></span> Travel advisory <span aria-hidden="true">↗</span></a>
     </div>
 </div>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="Explore Manipur home"><span class="brand-icon" aria-hidden="true"><i></i></span><span class="brand-name"><small>EXPLORE</small><strong>MANIPUR</strong></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>Menu <span aria-hidden="true">☰</span></button>
+        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="places.html">Destinations</a>
+            <a href="culture.html">Culture</a>
+            <a href="cuisine.html">Cuisine</a>
+            <a href="sports.html">Sports</a>
+            <a href="festivals.html">Festivals</a>
+            <a href="interactive.html" aria-current="page">Visitor FAQ</a>
+        </nav>
+        <a class="button button-green header-cta" href="plan.html">Plan your trip <span aria-hidden="true">↗</span></a>
+    </div>
+</header>
+<main id="main-content">
+
+    <section class="interior-hero guide-hero">
+        <div class="wrap interior-inner">
+            <p class="eyebrow eyebrow-light"><span aria-hidden="true"></span> Visitor resources</p>
+            <h1>Visitor FAQ</h1>
+            <p class="hero-description">Find answers about permits, where to start and how to prepare for a visit.</p>
+            <div class="hero-location"><span class="pin-icon" aria-hidden="true"></span> Imphal</div>
         </div>
     </section>
+    <div class="wrap">
+        <section class="section-space" aria-labelledby="faq-title">
+            <header class="section-heading"><h2 id="faq-title">Frequently asked questions</h2></header>
+            <div class="faq-list">
+                <details><summary>Where should I start on a first visit?</summary><p>Start with <a href="places.html#kangla">Kangla Fort</a> and <a href="places.html#ima-keithel">Ima Keithel</a> in Imphal. If local access allows, the <a href="plan.html#itineraries">sample itineraries</a> show how to add Loktak Lake and Keibul Lamjao National Park.</p></details>
+                <details><summary>Do I need an entry permit?</summary><p>Check the <a href="https://manipurilponline.mn.gov.in/forms/temporary-permit-info.aspx">Manipur Temporary ILP portal</a> if you’re an Indian visitor. International visitors should confirm their requirements with <a href="https://indianfrro.gov.in/eservices/home.jsp">e-FRRO</a> or an Indian mission.</p></details>
+                <details><summary>Where can I check current travel conditions?</summary><p>Read the <a href="plan.html#travel-advisory">travel advisory</a> before booking and ask your accommodation or district authorities about local access and transport. For weather, use the <a href="index.html#imphal-weather">Imphal weather panel</a> and the <a href="https://mausam.imd.gov.in/imphal/">IMD Imphal forecast</a>.</p></details>
+                <details><summary>What should I know before visiting a market or sacred site?</summary><p>Ask before photographing people or ceremonies, follow posted rules and use the guidance of hosts or attendants. Bring some cash for market purchases.</p></details>
+                <details><summary>Who do I call in an emergency?</summary><p>In India, <a href="tel:112">dial 112</a> for emergency assistance.</p></details>
+            </div>
+        </section>
+        <div class="guide-content section-space">
+            <section class="guide-card" aria-labelledby="quiz-title">
+                <header class="section-heading"><h2 id="quiz-title">Manipur quiz</h2><p>Test what you’ve learned about Manipur.</p></header>
+                <fieldset class="quiz-question">
+                    <legend>Which lake is famous for its floating phumdis?</legend>
+                    <label><input type="radio" name="q1" value="loktak"> Loktak Lake</label>
+                    <label><input type="radio" name="q1" value="dal"> Dal Lake</label>
+                    <label><input type="radio" name="q1" value="chilika"> Chilika Lake</label>
+                </fieldset>
+                <fieldset class="quiz-question">
+                    <legend>Whose story is told in Ras Leela?</legend>
+                    <label><input type="radio" name="q2" value="ramsita"> Rama and Sita</label>
+                    <label><input type="radio" name="q2" value="rasleela"> Radha and Krishna</label>
+                    <label><input type="radio" name="q2" value="shivparvati"> Shiva and Parvati</label>
+                </fieldset>
+                <fieldset class="quiz-question">
+                    <legend>Which endangered animal lives in Keibul Lamjao National Park?</legend>
+                    <label><input type="radio" name="q3" value="sangai"> Sangai deer</label>
+                    <label><input type="radio" name="q3" value="rhino"> One-horned rhinoceros</label>
+                    <label><input type="radio" name="q3" value="snowleopard"> Snow leopard</label>
+                </fieldset>
+                <button id="quiz-submit" class="button button-green" type="button" hidden>Check answers</button>
+                <p id="quiz-result" role="status"></p>
+            </section>
+        </div>
+    </div>
 </main>
-
-<footer>
-    Interactive page – quiz + mini festival calendar to make the site feel more alive.
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-main">
+            <div>
+                <a class="brand" href="index.html" aria-label="Explore Manipur home"><span class="brand-icon" aria-hidden="true"><i></i></span><span class="brand-name"><small>EXPLORE</small><strong>MANIPUR</strong></span></a>
+                <p>An independent travel guide to Manipur’s landscapes, food and living traditions.</p>
+            </div>
+            <nav aria-label="Explore Manipur footer links">
+                <strong>Explore</strong>
+                <a href="places.html">Destinations</a>
+                <a href="culture.html">Culture &amp; traditions</a>
+                <a href="cuisine.html">Manipuri cuisine</a>
+            </nav>
+            <nav aria-label="Visitor resources">
+                <strong>Visitor resources</strong>
+                <a href="plan.html">Plan your trip</a>
+                <a href="interactive.html">Visitor FAQ</a>
+                <a href="https://manipurtourism.gov.in/">Manipur Tourism <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
+        <div class="footer-bottom"><span>Explore Manipur</span><a href="#main-content">Back to top <span aria-hidden="true">↑</span></a></div>
+    </div>
 </footer>
-
-<script src="script.js"></script>
 </body>
 </html>

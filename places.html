@@ -2,141 +2,174 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Explore Manipur – Places to Visit</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find places to visit in Manipur, including Loktak Lake, Kangla Fort, and parks for family outings and picnics.">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#10392f">
+    <title>Explore Manipur | Destinations</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
-<body class="dark home-page">
-<nav class="navbar">
-    <div class="nav-container">
-        <div class="brand">
-            EXPLORE MANIPUR
-            <span>Culture • Cuisine • Journeys</span>
-        </div>
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="culture.html">Culture</a></li>
-            <li><a href="cuisine.html">Cuisine</a></li>
-            <li><a href="places.html" class="active">Places</a></li>
-            <li><a href="sports.html">Sports</a></li>
-            <li><a href="interactive.html">FAQ</a></li>
-        </ul>
+<body class="places-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="utility-bar">
+    <div class="wrap utility-inner">
+        <span><span class="pin-icon" aria-hidden="true"></span> Manipur, Northeast India</span>
+        <a href="plan.html#travel-advisory"><span class="notice-dot" aria-hidden="true"></span> Travel advisory <span aria-hidden="true">↗</span></a>
     </div>
-</nav>
+</div>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="Explore Manipur home"><span class="brand-icon" aria-hidden="true"><i></i></span><span class="brand-name"><small>EXPLORE</small><strong>MANIPUR</strong></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>Menu <span aria-hidden="true">☰</span></button>
+        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="places.html" aria-current="page">Destinations</a>
+            <a href="culture.html">Culture</a>
+            <a href="cuisine.html">Cuisine</a>
+            <a href="sports.html">Sports</a>
+            <a href="festivals.html">Festivals</a>
+            <a href="interactive.html">Visitor FAQ</a>
+        </nav>
+        <a class="button button-green header-cta" href="plan.html">Plan your trip <span aria-hidden="true">↗</span></a>
+    </div>
+</header>
+<main id="main-content">
 
-<main>
-    <section class="section">
-        <header class="section-header">
-            <h1 class="section-title">Places to Visit</h1>
-            <p class="section-subtitle">
-                From floating lakes to ancient forts and busy markets, each place tells a quieter side of Manipur.
-            </p>
-        </header>
-
-        <div class="culture-row">
-            <!-- Loktak Lake -->
-            <article class="photo-card"
-                     style="background-image: url('loktak.png');">
-                <div class="photo-card-content">
-                    <div class="photo-card-title">Loktak Lake</div>
-                    <div class="photo-card-tagline">
-                        The largest freshwater lake in Northeast India.
-                    </div>
-                    <div class="photo-chip-row">
-                        <span class="photo-chip">Boat rides</span>
-                        <span class="photo-chip">Sunrise</span>
-                        <span class="photo-chip">Nature</span>
-                    </div>
-                </div>
+    <section class="interior-hero places-hero">
+        <div class="wrap interior-inner">
+            <p class="eyebrow eyebrow-light"><span aria-hidden="true"></span> Where to go</p>
+            <h1>Destinations</h1>
+            <p class="hero-description">Find floating wetlands, historic sites, and parks for a day out with family or friends.</p>
+            <div class="hero-actions">
+                <a class="button button-gold" href="#parks" data-parks-link>Find parks &amp; picnic spots <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-location"><span class="pin-icon" aria-hidden="true"></span> Loktak Lake, Bishnupur</div>
+        </div>
+    </section>
+    <section class="wrap section-space">
+        <div class="split-heading filter-heading">
+            <div class="filter-bar" data-destination-filters hidden role="group" aria-label="Filter destinations">
+                <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All places</button>
+                <button class="filter-button" type="button" data-filter="nature" aria-pressed="false">Nature &amp; wildlife</button>
+                <button class="filter-button" type="button" data-filter="heritage" aria-pressed="false">Heritage</button>
+                <button class="filter-button" type="button" data-filter="city" aria-pressed="false">Markets</button>
+                <button class="filter-button" type="button" data-filter="parks" aria-pressed="false">Parks &amp; picnics</button>
+            </div>
+            <a class="text-link" href="plan.html#travel-advisory">Check access and travel advice <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="visually-hidden" data-filter-status role="status"></p>
+        <!-- IMAGE SLOTS: Change the src in a destination's image tag to swap its photo.
+             Paths are relative to this file. Use alt to describe what the photo shows. -->
+        <div class="destination-grid" data-destination-group>
+            <article class="destination-card detail-card" id="loktak" data-category="nature">
+                <div class="destination-image"><img src="loktak.png" alt="" loading="lazy"></div>
+                <div class="destination-content"><p class="eyebrow">Bishnupur · Nature</p><h2>Loktak Lake</h2><p>Look out over the circular phumdis, floating mats of vegetation that shape the lake. Check local boat availability and weather before getting on the water.</p><div class="inline-links"><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Loktak%20Lake%20Manipur" aria-label="Map for Loktak Lake">View map <span aria-hidden="true">↗</span></a><a class="text-link" href="https://manipurtourism.gov.in/in-around-loktak-lake/" aria-label="Official visitor information for Loktak Lake">Visitor information <span aria-hidden="true">↗</span></a></div></div>
             </article>
-
-            <!-- Keibul Lamjao National Park -->
-            <article class="photo-card"
-                     style="background-image: url('keibul_lamjao.jpg');">
-                <div class="photo-card-content">
-                    <div class="photo-card-title">Keibul Lamjao National Park</div>
-                    <div class="photo-card-tagline">
-                        The world’s only floating national park, home to the endangered Sangai deer.
-                    </div>
-                    <div class="photo-chip-row">
-                        <span class="photo-chip">Wildlife</span>
-                        <span class="photo-chip">Floating park</span>
-                        <span class="photo-chip">Sangai</span>
-                    </div>
-                </div>
+            <article class="destination-card detail-card" id="kangla" data-category="heritage">
+                <div class="destination-image"><img src="kangla.jpg" alt="" loading="lazy"></div>
+                <div class="destination-content"><p class="eyebrow">Imphal · Heritage</p><h2>Kangla Fort</h2><p>Walk through the historic royal compound in central Imphal. Allow time for the grounds and verify opening hours before visiting.</p><div class="inline-links"><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Kangla%20Fort%20Imphal" aria-label="Map for Kangla Fort">View map <span aria-hidden="true">↗</span></a><a class="text-link" href="https://manipurtourism.gov.in/imphal-city-surrounding-areas/" aria-label="Official visitor information for Kangla Fort">Visitor information <span aria-hidden="true">↗</span></a></div></div>
             </article>
-
-            <!-- Kangla Fort -->
-            <article class="photo-card"
-                     style="background-image: url('kangla.jpg');">
-                <div class="photo-card-content">
-                    <div class="photo-card-title">Kangla Fort</div>
-                    <div class="photo-card-tagline">
-                        Historic fort complex in Imphal, reflecting the region’s royal and colonial past.
-                    </div>
-                    <div class="photo-chip-row">
-                        <span class="photo-chip">History</span>
-                        <span class="photo-chip">Architecture</span>
-                        <span class="photo-chip">Evening walks</span>
-                    </div>
-                </div>
+            <article class="destination-card detail-card" id="ima-keithel" data-category="city">
+                <div class="destination-image"><img src="ima_keithel.png" alt="" loading="lazy"></div>
+                <div class="destination-content"><p class="eyebrow">Imphal · Local life</p><h2>Ima Keithel</h2><p>Browse produce, spices and handloom textiles at the women-led Mother’s Market. Ask before photographing vendors, and carry some cash for small purchases.</p><div class="inline-links"><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ima%20Keithel%20Imphal" aria-label="Map for Ima Keithel">View map <span aria-hidden="true">↗</span></a><a class="text-link" href="https://manipurtourism.gov.in/imphal-city-surrounding-areas/" aria-label="Official visitor information for Ima Keithel">Visitor information <span aria-hidden="true">↗</span></a></div></div>
             </article>
-
-            <!-- Ima Keithel -->
-            <article class="photo-card"
-                     style="background-image: url('ima_keithel.png');">
-                <div class="photo-card-content">
-                    <div class="photo-card-title">Ima Keithel (Mother’s Market)</div>
-                    <div class="photo-card-tagline">
-                        A market run entirely by women, filled with local produce, textiles, and daily essentials.
-                    </div>
-                    <div class="photo-chip-row">
-                        <span class="photo-chip">Market</span>
-                        <span class="photo-chip">Women-led</span>
-                        <span class="photo-chip">Shopping</span>
-                    </div>
-                </div>
+            <article class="destination-card detail-card" id="keibul-lamjao" data-category="nature">
+                <div class="destination-image"><img src="keibul_lamjao.jpg" alt="" loading="lazy"></div>
+                <div class="destination-content"><p class="eyebrow">Bishnupur · Wildlife</p><h2>Keibul Lamjao National Park</h2><p>The floating national park is home to the endangered Sangai deer. Confirm access to the viewing area before setting out, and bring binoculars if you have them.</p><div class="inline-links"><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Keibul%20Lamjao%20National%20Park" aria-label="Map for Keibul Lamjao National Park">View map <span aria-hidden="true">↗</span></a><a class="text-link" href="https://manipurtourism.gov.in/in-around-loktak-lake/" aria-label="Official visitor information for Keibul Lamjao National Park">Visitor information <span aria-hidden="true">↗</span></a></div></div>
             </article>
-
-            <!-- Hill Districts & Valleys -->
-            <article class="photo-card"
-                     style="background-image: url('hill.png');">
-                <div class="photo-card-content">
-                    <div class="photo-card-title">Hill Districts &amp; Valleys</div>
-                    <div class="photo-card-tagline">
-                        Ukhrul, Tamenglong and other hill regions offer trekking, waterfalls, and quiet villages.
-                    </div>
-                    <div class="photo-chip-row">
-                        <span class="photo-chip">Trekking</span>
-                        <span class="photo-chip">Waterfalls</span>
-                        <span class="photo-chip">Scenery</span>
-                    </div>
-                </div>
+            <article class="destination-card detail-card" id="shirui" data-category="nature">
+                <div class="destination-image"><img src="shiroi_lily.jpg" alt="" loading="lazy"></div>
+                <div class="destination-content"><p class="eyebrow">Ukhrul · Nature</p><h2>Shirui Hills</h2><p>The hills above Ukhrul are home to the rare Shirui lily. Check local trail access and ask a guide about conditions before planning a hike.</p><div class="inline-links"><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Shirui%20Kashong%20Peak%20Ukhrul" aria-label="Map for Shirui Hills">View map <span aria-hidden="true">↗</span></a><a class="text-link" href="https://manipurtourism.gov.in/shirui-lily-festival/" aria-label="Official visitor information for Shirui Hills">Visitor information <span aria-hidden="true">↗</span></a></div></div>
             </article>
-
-            <!-- Border Towns -->
-            <article class="photo-card"
-                     style="background-image: url('moreh.jpg');">
-                <div class="photo-card-content">
-                    <div class="photo-card-title">Border Towns &amp; Beyond</div>
-                    <div class="photo-card-tagline">
-                        Towns like Moreh open up trade and travel routes towards neighbouring countries.
-                    </div>
-                    <div class="photo-chip-row">
-                        <span class="photo-chip">Border town</span>
-                        <span class="photo-chip">Trade</span>
-                        <span class="photo-chip">Routes</span>
-                    </div>
-                </div>
+            <article class="destination-card detail-card" id="moreh" data-category="heritage">
+                <div class="destination-image"><img src="moreh.jpg" alt="" loading="lazy"></div>
+                <div class="destination-content"><p class="eyebrow">Tengnoupal · Border town</p><h2>Moreh</h2><p>Moreh sits on the India–Myanmar border. Check official border and travel advisories before considering a visit.</p><div class="inline-links"><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Moreh%20Manipur" aria-label="Map for Moreh">View map <span aria-hidden="true">↗</span></a><a class="text-link" href="plan.html#travel-advisory" aria-label="Travel advisory for Moreh">Travel advisory <span aria-hidden="true">↗</span></a></div></div>
             </article>
         </div>
     </section>
+    <section class="parks-section" id="parks" aria-labelledby="parks-title" data-destination-group>
+        <div class="wrap section-space">
+            <header class="section-heading">
+                <p class="eyebrow"><span aria-hidden="true"></span> Family outings</p>
+                <h2 id="parks-title">Parks &amp; picnic spots</h2>
+                <p>Find a lakeside spot to share a meal, a park with space for children to play, or a quiet place for a walk.</p>
+            </header>
+            <!-- PARK PHOTOS: Remove the comment around an IMAGE SLOT to show that photo.
+                 Set src to the image file path and replace the example alt text. -->
+            <div class="destination-grid">
+                <article class="destination-card detail-card park-card" id="santhei-natural-park" data-category="parks">
+                    
+                    <div class="destination-image">
+                        <img src="andro.png" alt="Describe your Santhei Natural Park photo" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <p class="eyebrow">Andro · Imphal East</p>
+                        <h3>Santhei Natural Park</h3>
+                        <p>A community-developed park with grassy areas around a reservoir at the foot of the hills. Bring a blanket for a family picnic and take a walk by the water.</p>
+                        <div class="inline-links">
+                            <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Santhei+Natural+Park+Andro+Manipur" aria-label="Map for Santhei Natural Park">View map <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://imphaleast.nic.in/tourist-place/santhei_natural_park/" aria-label="Official visitor information for Santhei Natural Park">Visitor information <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="destination-card detail-card park-card" id="mmrc-unity-park" data-category="parks">
+                    <div class="destination-image">
+                        <img src="mmrc.jpg" alt="Describe your MMRC and Unity Park photo" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <p class="eyebrow">Khangabok · Thoubal</p>
+                        <h3>MMRC &amp; Unity Park</h3>
+                        <p>Take the kids to the children’s park, then explore the traditional buildings together, including a Meitei Yumjao, a traditional Meitei house.</p>
+                        <div class="inline-links">
+                            <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=MMRC+Unity+Park+Khangabok+Manipur" aria-label="Map for MMRC and Unity Park">View map <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://manipurtourism.gov.in/1508-2/" aria-label="Official visitor information for MMRC and Unity Park">Visitor information <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="destination-card detail-card park-card" id="loukoipat-ecological-park" data-category="parks">
+    
+                    <div class="destination-image">
+                        <img src="loukoipat.jpg" alt="Describe your Loukoipat Ecological Park photo" loading="lazy">
+                    </div>
+                
+                    <div class="destination-content">
+                        <p class="eyebrow">Bishnupur</p>
+                        <h3>Loukoipat Ecological Park</h3>
+                        <p>A small lake surrounded by wooded hills just outside Bishnupur. Go for the views and a walk by the lake, and ask locally if boating is running.</p>
+                        <div class="inline-links">
+                            <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Loukoipat+Ecological+Park+Bishnupur+Manipur" aria-label="Map for Loukoipat Ecological Park">View map <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://bishnupur.nic.in/tourist-place/loukoipat/" aria-label="Official visitor information for Loukoipat Ecological Park">Visitor information <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <p class="parks-note"><strong>Before you go</strong> Confirm opening hours and ask about outside food, cooking, and group bookings. <a href="plan.html#travel-advisory">Check the latest travel advice</a> before setting out.</p>
+        </div>
+    </section>
 </main>
-
-<footer>
-    Manipur’s landscapes blend floating worlds, ancient ruins, and quiet valleys — 
-    inviting every traveler to slow down and breathe.
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-main">
+            <div>
+                <a class="brand" href="index.html" aria-label="Explore Manipur home"><span class="brand-icon" aria-hidden="true"><i></i></span><span class="brand-name"><small>EXPLORE</small><strong>MANIPUR</strong></span></a>
+                <p>An independent travel guide to Manipur’s landscapes, food and living traditions.</p>
+            </div>
+            <nav aria-label="Explore Manipur footer links">
+                <strong>Explore</strong>
+                <a href="places.html">Destinations</a>
+                <a href="culture.html">Culture &amp; traditions</a>
+                <a href="cuisine.html">Manipuri cuisine</a>
+            </nav>
+            <nav aria-label="Visitor resources">
+                <strong>Visitor resources</strong>
+                <a href="plan.html">Plan your trip</a>
+                <a href="interactive.html">Visitor FAQ</a>
+                <a href="https://manipurtourism.gov.in/">Manipur Tourism <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
+        <div class="footer-bottom"><span>Explore Manipur</span><a href="#main-content">Back to top <span aria-hidden="true">↑</span></a></div>
+    </div>
 </footer>
-
-<script src="script.js"></script>
 </body>
 </html>
